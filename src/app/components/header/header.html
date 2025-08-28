@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Medellín Adventure</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="header.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container">
+        <div class="brand-section">
+          <div class="logo-container">
+            <img
+              src="/img/logo original.png"
+              alt="Logo The Medellín Adventure"
+              class="logo"
+              loading="eager"
+            />
+          </div>
+          <div class="text-section">
+            <div class="header-title">The Medellín Adventure.</div>
+            <div class="header-subtitle">Explora el mundo desde tu pantalla</div>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+            <i class="fas fa-home"></i>
+            Inicio
+          </a>
+          <a routerLink="/nosotros" routerLinkActive="active">
+            <i class="fas fa-users"></i>
+            Nosotros
+          </a>
+          <a routerLink="/productos" routerLinkActive="active">
+            <i class="fas fa-map-marked-alt"></i>
+            Destinos
+          </a>
+          <a routerLink="/contacto" routerLinkActive="active">
+            <i class="fas fa-envelope"></i>
+            Contacto
+          </a>
+        </nav>
+      </div>
+    </header>
+  </body>
+</html>

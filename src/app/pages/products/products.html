@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Medellín Adventure.</title>
+    <link rel="stylesheet" href="products.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="main-title">¡Haz clic y conoce nuestras aventuras!</h1>
+
+      <div class="cards-grid">
+        <div class="card" onclick="selectTour('medellin')">
+          <div class="card-image">
+            <img
+              src="/img/city tour.webp"
+              alt="City Tour Medellín"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none">City Tour Medellín</div>
+            <div class="card-overlay"></div>
+            <div class="card-badge">Popular</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">City Tour Medellín</h3>
+            <p class="card-subtitle">Tour Compartido y Privado</p>
+            <div class="card-features">
+              <span class="feature">🏛️ Centro Histórico</span>
+              <span class="feature">🚡 Metro Cable</span>
+              <span class="feature">🎨 Arte Urbano</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">Desde $45.000</span>
+              <button class="btn-reserve">Reservar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" onclick="selectTour('comuna13')">
+          <div class="card-image">
+            <img
+              src="/img/comuna 13.webp"
+              alt="Graffitour Comuna 13"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none">Graffitour Comuna 13</div>
+            <div class="card-overlay"></div>
+            <div class="card-badge trending">Trending</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Graffitour - Comuna 13</h3>
+            <p class="card-subtitle">Tour Compartido y Privado</p>
+            <div class="card-features">
+              <span class="feature">🎨 Grafitis</span>
+              <span class="feature">🎵 Hip Hop</span>
+              <span class="feature">📚 Historia</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">Desde $35.000</span>
+              <button class="btn-reserve">Reservar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" onclick="selectTour('constelaciones')">
+          <div class="card-image">
+            <img
+              src="/img/museo rafael.webp"
+              alt="Constelaciones"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none">Museo Rafael Uribe Uribe</div>
+            <div class="card-overlay"></div>
+            <div class="card-badge premium">Premium</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Museo Rafael Uribe Uribe</h3>
+            <p class="card-subtitle">Tour Privado</p>
+            <div class="card-features">
+              <span class="feature">🖼️ Arte</span>
+              <span class="feature">🏛️ Arquitectura</span>
+              <span class="feature">🌟 Cultura</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">Desde $65.000</span>
+              <button class="btn-reserve">Reservar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" onclick="selectTour('guatape')">
+          <div class="card-image">
+            <img
+              src="img/guatape.webp"
+              alt="Guatapé"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none">Guatapé</div>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Guatapé</h3>
+            <p class="card-subtitle">Tour Compartido y Privado</p>
+            <div class="card-features">
+              <span class="feature">🏔️ Peñol</span>
+              <span class="feature">🏘️ Zócalos</span>
+              <span class="feature">🛥️ Paseo en Lancha</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">Desde $55.000</span>
+              <button class="btn-reserve">Reservar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" onclick="selectTour('casa-flores')">
+          <div class="card-image">
+            <img
+              src="/img/tour del cafe.webp"
+              alt="Casa de las Flores"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none">Casa de las Flores</div>
+            <div class="card-overlay"></div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Tour del Cafe</h3>
+            <p class="card-subtitle">Tour Privado</p>
+            <div class="card-features">
+              <span class="feature">☕ Café</span>
+              <span class="feature">🌿 Naturaleza</span>
+              <span class="feature">🏞️ Paisajes</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">Desde $40.000</span>
+              <button class="btn-reserve">Reservar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" onclick="selectTour('pablo-escobar')">
+          <div class="card-image">
+            <img
+              src="/img/tour pablo escobar.webp"
+              alt="Resiliencia Activa"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none">Resiliencia Activa</div>
+            <div class="card-overlay"></div>
+            <div class="card-badge historical">Histórico</div>
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Resiliencia Activa - Pablo Escobar</h3>
+            <p class="card-subtitle">Tour Compartido y Privado</p>
+            <div class="card-features">
+              <span class="feature">📖 Historia</span>
+              <span class="feature">🏛️ Monumentos</span>
+              <span class="feature">🕊️ Memoria</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">Desde $50.000</span>
+              <button class="btn-reserve">Reservar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function selectTour(tourName) {
+        console.log('Tour seleccionado:', tourName);
+        alert('Has seleccionado el tour: ' + tourName);
+        // Aquí puedes agregar la lógica de navegación para Angular
+        // Por ejemplo: this.router.navigate(['/tour', tourName]);
+      }
+
+      // Función para mostrar mensaje cuando se hace clic en reservar
+      document.addEventListener('DOMContentLoaded', function () {
+        const buttons = document.querySelectorAll('.btn-reserve');
+        buttons.forEach((button) => {
+          button.addEventListener('click', function (e) {
+            e.stopPropagation();
+            alert('¡Funcionalidad de reserva en desarrollo!');
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
